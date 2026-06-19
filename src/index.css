@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Configure manual dark mode toggling */
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    background-color: #f8fafc; /* light theme: bg-slate-50 */
+    color: #0f172a;            /* light theme: text-slate-900 */
+    transition-property: color, background-color;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Target the body when the html root element has the .dark class */
+  :root.dark body {
+    background-color: #020617; /* dark theme: bg-slate-950 */
+    color: #f8fafc;            /* dark theme: text-slate-50 */
+  }
+}
