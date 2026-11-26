@@ -35,8 +35,8 @@ function MainLayout() {
 export default function App() {
   return (
     <FinanceProvider>
-      <BrowserRouter>
-        <MainLayout />
+      <BrowserRouter basename="/FinTrack-Project">
+       <MainLayout />
       </BrowserRouter>
     </FinanceProvider>
   );
